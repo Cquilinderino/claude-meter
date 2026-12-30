@@ -1,0 +1,62 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261230075216
+Username: runnervm8z2it\runneradmin
+RunAs User: runnervm8z2it\runneradmin
+Configuration Name: 
+Machine: runnervm8z2it (Microsoft Windows NT 10.0.26100.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.EXE -command . 'D:\a\_temp\e98fc04b-5f17-48e5-9b81-faa2e94ddaab.ps1'
+Process ID: 5172
+PSVersion: 5.1.26100.34029
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.34029
+BuildVersion: 10.0.26100.34029
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is log.txt
+
+
+Passed: The mode button switches to dark
+Passed: Dragging moves it and saves the spot (232, 232)
+Passed: A second copy closes itself
+Memory 77 MB, processor 0.08% of one core
+Name            Length
+----            ------
+ClaudeMeter.exe 176128
+
+added 2 packages in 6s
+card-closed.png  11971
+dark-100-car...  23534
+dark-100.png     11772
+dark-30-card...  23195
+dark-30.png      11861
+dark-62-card...  23342
+dark-62.png      12022
+dark-81-card...  23678
+dark-81.png      11805
+dark-94-card...  24302
+dark-94.png      12369
+dragged.png      35400
+light-100-ca...  23501
+light-100.png    11637
+light-30-car...  23489
+light-30.png     12066
+light-62-car...  23612
+light-62.png     12169
+light-81-car...  23912
+light-81.png     11805
+light-94-car...  24392
+light-94.png     12291
+menu.png         25312
+mode-pressed...  23330
+no-data.png      17867
+not-installe...  18396
+reopened.png     35400
+signed-out.png   17328
+**********************
+Windows PowerShell transcript end
+End time: 20261230075517
+**********************
