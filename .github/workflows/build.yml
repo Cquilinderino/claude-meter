@@ -1,0 +1,39 @@
+name: Build
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md', 'docs/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        shell: powershell
+        run: .\build.ps1
+      - name: Test
+        shell: powershell
+        run: .\tests\shots.ps1
+      - name: Keep the exe and screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: claude-meter
+          path: |
+            dist/ClaudeMeter.exe
+            shots/*.png
+      - name: Release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="v$(tr -d '[:space:]' < VERSION)"
+          if gh release view "$version" >/dev/null 2>&1; then
+            echo "$version is already out"
+          else
+            gh release create "$version" dist/ClaudeMeter.exe --target "$GITHUB_SHA" --title "Claude Meter $version" --notes "Download ClaudeMeter.exe and run it. The steps for a fresh PC are in the README."
+          fi
